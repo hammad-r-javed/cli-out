@@ -1,4 +1,4 @@
-package io.github.hammad_r_javed;
+package io.github.hammad_r_javed.cliout;
 
 import java.util.List;
 import java.util.Optional;
